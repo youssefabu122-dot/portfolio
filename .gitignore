@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env*
+*.tsbuildinfo
+
+# Originals of the photo and CV. The published versions are in /public.
+/Personal Photo.JPG
+/*.pdf
