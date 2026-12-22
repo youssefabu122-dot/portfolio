@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@import "@fontsource-variable/plus-jakarta-sans";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-canvas: #0b1120;
+  --color-surface: #182235;
+  --color-line: #2b3a54;
+  --color-primary: #6366f1;
+  /* A deeper indigo for areas that carry small white text (meets WCAG AA). */
+  --color-primary-deep: #4f46e5;
+  --color-accent: #22d3ee;
+  --color-ink: #f8fafc;
+  --color-muted: #aebbd0;
+
+  --breakpoint-xs: 26rem;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: var(--color-primary-deep);
+    color: var(--color-ink);
+  }
+}
+
+@utility shell {
+  width: 100%;
+  max-width: 77rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+/* Motion is opt-in: visitors who prefer reduced motion get the finished page immediately. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .reveal {
+    opacity: 0;
+    translate: 0 1.25rem;
+    transition:
+      opacity 0.7s ease,
+      translate 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  .hero-screen {
+    animation: slide-in 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  }
+
+  .hero-screen-late {
+    animation-delay: 0.15s;
+  }
+
+  .expand {
+    animation: slide-in-up 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    translate: 2.5rem 0;
+  }
+}
+
+@keyframes slide-in-up {
+  from {
+    opacity: 0;
+    translate: 0 1rem;
+  }
+}
