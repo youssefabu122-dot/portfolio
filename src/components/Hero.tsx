@@ -23,6 +23,7 @@ export function Hero() {
             {site.headline}
           </p>
           <p className="mt-4 max-w-lg text-muted">{site.intro}</p>
+          <p className="mt-4 max-w-lg font-medium">{site.availability}</p>
 
           <div className="mt-8 flex flex-col gap-3 xs:flex-row xs:flex-wrap">
             <a href="#projects" className={`${button} bg-primary-deep hover:bg-[#4338ca]`}>

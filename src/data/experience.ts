@@ -10,25 +10,26 @@ interface Role {
 /** Matches the CV in /public. Update both together. */
 export const roles: Role[] = [
   {
-    title: "Operations & POS Support Officer",
-    company: "VaultsPay",
-    period: "August 2025 – Present",
-    context: "Payment service provider, Dubai, UAE",
+    title: "Operations Specialist",
+    company: "Paymob",
+    period: "April 2026 – Present",
+    context: "Payment service provider",
     work: [
-      "Support more than 150 POS terminals, including their configuration and deployment",
-      "Onboard merchants on backend platforms, MPGS and Zoho CRM, with more than 100 so far",
-      "Prepare VAT and transaction-fee reports, and maintain merchant and transaction data",
-      "Work with other teams to improve internal processes and resolve issues faster",
+      "Handle daily payment operations and merchant account requests",
+      "Resolve transaction and operational issues with internal teams",
+      "Keep operational data and records accurate",
     ],
   },
   {
-    title: "Operations Specialist",
-    company: "Paymob",
-    context: "Payment service provider",
+    title: "Operations & POS Support Officer",
+    company: "VaultsPay",
+    period: "August 2025 – April 2026",
+    context: "Payment service provider, Dubai, UAE",
     work: [
-      "Handled daily payment operations and merchant account requests",
-      "Resolved transaction and operational issues with internal teams",
-      "Kept operational data and records accurate",
+      "Supported more than 150 POS terminals, including their configuration and deployment",
+      "Onboarded more than 100 merchants on backend platforms, MPGS and Zoho CRM",
+      "Prepared VAT and transaction-fee reports, and maintained merchant and transaction data",
+      "Worked with other teams to improve internal processes and resolve issues faster",
     ],
   },
 ];
@@ -43,9 +44,9 @@ export const transferableSkills = [
 
 export const education = [
   {
-    title: "Constructor University, Germany",
+    title: "Constructor University, Bremen, Germany",
     detail: "B.Sc. Computer Science, September 2025 – Present",
-    note: "First year completed, with a foundation in algorithms, data structures and problem-solving.",
+    note: "Second-year student, with a foundation in algorithms, data structures and problem-solving.",
   },
   {
     title: "Front-End Development Training",

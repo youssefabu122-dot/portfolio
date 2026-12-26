@@ -7,6 +7,7 @@ interface SiteConfig {
   role: string;
   headline: string;
   intro: string;
+  availability: string;
   description: string;
   url: string | null;
   cv: string | null;
@@ -24,6 +25,8 @@ export const site: SiteConfig = {
   headline: "Building modern web experiences with a strong foundation in computer science.",
   intro:
     "I started working in FinTech at 17. Today I study Computer Science at Constructor University in Germany and build web interfaces with React, Next.js and TypeScript.",
+  availability:
+    "Junior Frontend Developer (React, Next.js, TypeScript) based in Dubai. Open to remote roles worldwide and hybrid roles in the UAE. Available within two weeks.",
   description:
     "Portfolio of Youssef Abubakr, a front-end developer and Computer Science student at Constructor University. Projects built with React, Next.js, TypeScript and JavaScript.",
 
@@ -31,7 +34,7 @@ export const site: SiteConfig = {
   url: "https://youssefabu122-dot.github.io/portfolio",
 
   // A PDF in /public.
-  cv: "youssef-abubakr-cv.pdf",
+  cv: "Youssef_Abubakr_CV_Website.pdf",
 
   links: {
     email: "youssefabu122@gmail.com",
