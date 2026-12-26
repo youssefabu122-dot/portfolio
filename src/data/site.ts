@@ -21,14 +21,14 @@ interface SiteConfig {
 
 export const site: SiteConfig = {
   name: "Youssef Abubakr",
-  role: "Front-End Developer & Computer Science Student",
+  role: "Software Engineer & Computer Science Student",
   headline: "Building modern web experiences with a strong foundation in computer science.",
   intro:
-    "I started working in FinTech at 17. Today I study Computer Science at Constructor University in Germany and build web interfaces with React, Next.js and TypeScript.",
+    "I started working in fintech at the age of 17. Today, I study Computer Science at Constructor University in Germany and build interactive web applications using React, Next.js, TypeScript, and JavaScript.",
   availability:
-    "Junior Frontend Developer (React, Next.js, TypeScript) based in Dubai. Open to remote roles worldwide and hybrid roles in the UAE. Available within two weeks.",
+    "Software Engineer with a focus on Frontend Development (React, Next.js, TypeScript). Based in Dubai, UAE. Open to remote roles worldwide and hybrid roles in the UAE. Available to start within two weeks.",
   description:
-    "Portfolio of Youssef Abubakr, a front-end developer and Computer Science student at Constructor University. Projects built with React, Next.js, TypeScript and JavaScript.",
+    "Portfolio of Youssef Abubakr, a Software Engineer and Computer Science student at Constructor University. Projects built with React, Next.js, TypeScript and JavaScript.",
 
   // The address of the published site, for example "https://example.com".
   url: "https://youssefabu122-dot.github.io/portfolio",

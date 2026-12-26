@@ -29,8 +29,8 @@ export function Contact() {
         <Reveal className="lg:col-span-6">
           <SectionTitle id="contact-title">Let’s work together</SectionTitle>
           <p className="mt-5 max-w-md text-lg">
-            I’m interested in junior front-end roles and freelance projects. If you have
-            something in mind, I’d be glad to hear about it.
+            I’m interested in Software Engineer and Frontend Engineer roles, and freelance projects. If
+            you have something in mind, I’d be glad to hear about it.
           </p>
         </Reveal>
 

@@ -24,7 +24,8 @@ export function About() {
         <p>
           To put that foundation into practice, I completed an intensive six-month front-end course
           built around assignments and hands-on projects. The work on this page comes from that
-          training. My next goal is to become a full-stack developer.
+          training. My next goal is to become a Full-Stack AI Engineer, building intelligent
+          applications and integrating AI agents to solve real-world business problems.
         </p>
       </Reveal>
     </Section>

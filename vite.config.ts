@@ -30,7 +30,7 @@ function seo(): Plugin {
             "@context": "https://schema.org",
             "@type": "Person",
             name: site.name,
-            jobTitle: "Front-End Developer",
+            jobTitle: "Software Engineer",
             affiliation: { "@type": "CollegeOrUniversity", name: "Constructor University" },
             sameAs: [site.links.github, site.links.linkedin].filter(Boolean),
           }),
